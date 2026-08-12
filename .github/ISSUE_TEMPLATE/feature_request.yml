@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest an improvement or new workflow for Anvil CSG.
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: checkboxes
+    attributes:
+      label: Duplicate check
+      options:
+        - label: I searched open and closed issues and did not find this suggestion.
+          required: true
+  - type: textarea
+    attributes:
+      label: Problem or workflow
+      description: Explain the level-design problem you are trying to solve.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed solution
+      description: Describe how you would expect this to work in Anvil.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternatives considered
+      description: Describe any current workaround or other approach you tried.
+  - type: textarea
+    attributes:
+      label: References
+      description: Add screenshots, videos, or examples from other level editors if useful.
