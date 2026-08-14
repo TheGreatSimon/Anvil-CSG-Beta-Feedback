@@ -1,6 +1,8 @@
 # Anvil CSG Beta Feedback
 
-This private repository is the issue tracker for Anvil CSG beta testers. It does not contain Anvil CSG source code or distributable asset files.
+This public repository is the issue tracker for Anvil CSG beta testers. It does not contain Anvil CSG source code or distributable asset files.
+
+See the [public changelog](CHANGELOG.md) for features, improvements, and fixes delivered throughout the beta.
 
 ## Current beta status
 
