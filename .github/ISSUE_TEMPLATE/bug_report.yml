@@ -1,49 +1,53 @@
-name: Bug Report
-description: Report a reproducible problem in the Anvil CSG beta.
+name: "Bug Report"
+description: "Report a reproducible problem in the Anvil CSG beta."
 title: "[Bug]: "
-labels:
-  - bug
-  - needs-triage
+labels: ["bug", "needs-triage"]
 body:
   - type: checkboxes
+    id: duplicate-check
     attributes:
-      label: Duplicate check
+      label: "Duplicate check"
       options:
-        - label: I searched open and closed issues and did not find this problem.
+        - label: "I searched open and closed issues and did not find this problem."
           required: true
   - type: input
+    id: anvil-version
     attributes:
-      label: Anvil CSG version
-      description: Enter the beta build or commit/version shown by Anvil.
+      label: "Anvil CSG version"
+      description: "Enter the beta build or commit/version shown by Anvil."
       placeholder: "Example: Beta 3.3"
     validations:
       required: true
   - type: input
+    id: unity-version
     attributes:
-      label: Unity version
+      label: "Unity version"
       placeholder: "Example: 6000.4.7f1"
     validations:
       required: true
   - type: dropdown
+    id: render-pipeline
     attributes:
-      label: Render pipeline
+      label: "Render pipeline"
       options:
-        - Built-in Render Pipeline
-        - Universal Render Pipeline (URP)
-        - High Definition Render Pipeline (HDRP)
-        - Other or unknown
+        - "Built-in Render Pipeline"
+        - "Universal Render Pipeline (URP)"
+        - "High Definition Render Pipeline (HDRP)"
+        - "Other or unknown"
     validations:
       required: true
   - type: textarea
+    id: problem
     attributes:
-      label: Problem
-      description: Describe what went wrong and where it happened.
+      label: "Problem"
+      description: "Describe what went wrong and where it happened."
     validations:
       required: true
   - type: textarea
+    id: reproduction-steps
     attributes:
-      label: Reproduction steps
-      description: Give the smallest exact sequence that reproduces the problem.
+      label: "Reproduction steps"
+      description: "Give the smallest exact sequence that reproduces the problem."
       placeholder: |
         1. Open...
         2. Select...
@@ -51,20 +55,24 @@ body:
     validations:
       required: true
   - type: textarea
+    id: expected-result
     attributes:
-      label: Expected result
+      label: "Expected result"
     validations:
       required: true
   - type: textarea
+    id: actual-result
     attributes:
-      label: Actual result
+      label: "Actual result"
     validations:
       required: true
   - type: textarea
+    id: logs-and-screenshots
     attributes:
-      label: Logs and screenshots
-      description: Drag screenshots here and paste the relevant Console or Editor.log section. Remove private information first.
+      label: "Logs and screenshots"
+      description: "Drag screenshots here and paste the relevant Console or Editor.log section. Remove private information first."
   - type: textarea
+    id: additional-context
     attributes:
-      label: Additional context
-      description: Mention whether it happens in a new empty project and anything else that may help reproduce it.
+      label: "Additional context"
+      description: "Mention whether it happens in a new empty project and anything else that may help reproduce it."

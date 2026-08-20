@@ -1,33 +1,36 @@
-name: Feature Request
-description: Suggest an improvement or new workflow for Anvil CSG.
+name: "Feature Request"
+description: "Suggest an improvement or new workflow for Anvil CSG."
 title: "[Feature]: "
-labels:
-  - enhancement
-  - needs-triage
+labels: ["enhancement", "needs-triage"]
 body:
   - type: checkboxes
+    id: duplicate-check
     attributes:
-      label: Duplicate check
+      label: "Duplicate check"
       options:
-        - label: I searched open and closed issues and did not find this suggestion.
+        - label: "I searched open and closed issues and did not find this suggestion."
           required: true
   - type: textarea
+    id: problem-or-workflow
     attributes:
-      label: Problem or workflow
-      description: Explain the level-design problem you are trying to solve.
+      label: "Problem or workflow"
+      description: "Explain the level-design problem you are trying to solve."
     validations:
       required: true
   - type: textarea
+    id: proposed-solution
     attributes:
-      label: Proposed solution
-      description: Describe how you would expect this to work in Anvil.
+      label: "Proposed solution"
+      description: "Describe how you would expect this to work in Anvil."
     validations:
       required: true
   - type: textarea
+    id: alternatives-considered
     attributes:
-      label: Alternatives considered
-      description: Describe any current workaround or other approach you tried.
+      label: "Alternatives considered"
+      description: "Describe any current workaround or other approach you tried."
   - type: textarea
+    id: references
     attributes:
-      label: References
-      description: Add screenshots, videos, or examples from other level editors if useful.
+      label: "References"
+      description: "Add screenshots, videos, or examples from other level editors if useful."
